@@ -1,3 +1,5 @@
+> **Moved (11 Dec 2026):** Sector Radar-J now lives in the FCC repo, [`Yourfate1312/financial-command-center`](https://github.com/Yourfate1312/financial-command-center/tree/main/sectors), under `sectors/` (merged with full history). Data refreshes there at 18:45 IST Mon–Fri. This repository is archived and no longer updated.
+
 # Sector Radar-J
 
 Sector rotation and Relative Rotation Graph (RRG) dashboard for 34 NSE sector baskets covering ~1,300 liquid mainboard stocks (market cap above Rs 1,000 cr, 60-day average traded value above Rs 1 cr), benchmarked to the Nifty 500. Baskets are market-cap weighted with a 20% cap per stock.
